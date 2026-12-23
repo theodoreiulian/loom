@@ -1,7 +1,7 @@
-# Loom — Project Context
+# Genloom — Project Context
 
 ## Project Overview
-**Loom** is a node-based AI workflow editor for building image and video generation
+**Genloom** is a node-based AI workflow editor for building image and video generation
 pipelines. Users wire together prompt, reference-image, prompt-engineering and
 generator nodes on a canvas. It is a pure browser app: keys live in `localStorage`
 and requests go straight from the browser to each provider.
@@ -19,7 +19,7 @@ and requests go straight from the browser to each provider.
 
 ### Model registry (`src/models/`)
 Every generative model is one declarative `ModelSpec` — wire id, capabilities and
-the parameters Loom should render. The registry drives the settings UI, the
+the parameters Genloom should render. The registry drives the settings UI, the
 request payload and validation, so adding a model is a catalog entry, not a code
 path.
 

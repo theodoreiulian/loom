@@ -68,7 +68,7 @@ function VideoGenNode({ id, data }: { id: string; data: VideoGenNodeData }) {
     if (data.resultVideo.startsWith('data:') || data.resultVideo.startsWith('blob:')) {
       const a = document.createElement('a');
       a.href = data.resultVideo;
-      a.download = `loom-video-${Date.now()}.mp4`;
+      a.download = `genloom-video-${Date.now()}.mp4`;
       a.click();
     } else {
       window.open(data.resultVideo, '_blank', 'noopener');

@@ -14,6 +14,8 @@ export interface ProjectData {
   viewport: Viewport;
 }
 
+// Storage names keep the old "loom" prefix, as do the `Loom:` localStorage keys:
+// renaming them would orphan every user's saved projects and API keys.
 const DB_NAME = 'loom_db';
 const STORE_NAME = 'keyval';
 const PROJECTS_LIST_KEY = 'loom_projects_list';

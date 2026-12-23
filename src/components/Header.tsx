@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Settings, Sun, Moon, ChevronLeft, Edit2 } from 'lucide-react';
-import { LoomLogo } from './LoomLogo';
+import { GenloomLogo } from './GenloomLogo';
 import { useTheme } from '../context/ThemeContext';
 import { useProject } from '../context/ProjectContext';
 import { updateProjectName } from '../store/projectStore';
@@ -98,7 +98,7 @@ export default function Header({ onOpenSettings }: HeaderProps) {
         </div>
 
         {/* Center: Logo */}
-        <LoomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
+        <GenloomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
 
         <div className="flex-1" />
 

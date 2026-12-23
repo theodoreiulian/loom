@@ -19,7 +19,7 @@ import {
   X,
 } from "lucide-react";
 import { ALL_MODELS } from "../models";
-import { LoomLogo } from "./LoomLogo";
+import { GenloomLogo } from "./GenloomLogo";
 import "./LandingPage.css";
 
 const scenes = [
@@ -305,7 +305,7 @@ export default function LandingPage() {
         Skip to how it works
       </a>
       <header className="landing-header">
-        <LoomLogo />
+        <GenloomLogo />
         <nav
           className={menuOpen ? "landing-nav nav-open" : "landing-nav"}
           aria-label="Main navigation"
@@ -388,7 +388,7 @@ export default function LandingPage() {
             <span>
               MODELS & PROVIDERS
               <br />
-              AVAILABLE IN LOOM
+              AVAILABLE IN GENLOOM
             </span>
             <div>
               <span className="provider-google">Google</span>
@@ -421,7 +421,7 @@ export default function LandingPage() {
               <h2 id="possibilities-title">
                 A few ways
                 <br />
-                <span>to use Loom.</span>
+                <span>to use Genloom.</span>
               </h2>
             </div>
             <p>
@@ -525,7 +525,7 @@ export default function LandingPage() {
               <p>
                 Add a key from fal.ai, Google or another supported provider.
                 <br className="desktop-break" /> You pay the provider for
-                generation; Loom has no subscription or credit bundles.
+                generation; Genloom has no subscription or credit bundles.
               </p>
             </div>
             <span className="keys-badge">
@@ -549,7 +549,7 @@ export default function LandingPage() {
         </section>
       </main>
       <footer className="landing-footer">
-        <LoomLogo />
+        <GenloomLogo />
         <span>A browser-based editor for AI images and video.</span>
         <a href="#/editor">
           Open canvas <ArrowRight size={14} />

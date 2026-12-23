@@ -1,11 +1,11 @@
-# Loom
+# Genloom
 
 A node-based editor for chaining AI image, video, and text generation. Runs entirely in your browser — you bring your own API keys, and requests go straight from your browser to the provider. No backend, no accounts, no credits to buy.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="src/assets/loom-logo-dark.svg" />
-    <img src="src/assets/loom-logo.svg" alt="Loom" width="200" />
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/genloom-logo-dark.svg" />
+    <img src="src/assets/genloom-logo.svg" alt="Genloom" width="200" />
   </picture>
 </p>
 
@@ -13,7 +13,7 @@ A node-based editor for chaining AI image, video, and text generation. Runs enti
 
 Most hosted node editors for AI generation resell API access at a markup and lock your work behind their billing. If you're already paying OpenAI or Google directly, there's no reason to also pay someone else's per-credit fee on top.
 
-Loom is the editor without that part. Your keys live in `localStorage`.
+Genloom is the editor without that part. Your keys live in `localStorage`.
 
 ## What works today
 
@@ -32,8 +32,8 @@ Most models run through [fal.ai](https://fal.ai), so a single key covers the bul
 ## Running it
 
 ```bash
-git clone https://github.com/theodoreiulian/loom.git
-cd loom
+git clone https://github.com/theodoreiulian/genloom.git
+cd genloom
 npm install
 npm run dev
 ```
