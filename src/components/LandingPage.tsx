@@ -19,6 +19,7 @@ import {
   X,
 } from "lucide-react";
 import { ALL_MODELS } from "../models";
+import { LoomLogo } from "./LoomLogo";
 import "./LandingPage.css";
 
 const scenes = [
@@ -47,26 +48,6 @@ const scenes = [
     type: "Concept exploration",
   },
 ];
-
-function LoomMark({ className = "" }: { className?: string }) {
-  return (
-    <svg
-      className={className}
-      width="32"
-      height="32"
-      viewBox="-1 1.5 34 34"
-      fill="none"
-      aria-hidden="true"
-    >
-      <path
-        d="M8 5v14a8 8 0 0 0 16 0V5M3 10v9a13 13 0 0 0 26 0v-9M13 5v14a3 3 0 0 0 6 0V5"
-        stroke="currentColor"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
 
 function WorkflowPreview() {
   const [scene, setScene] = useState(0);
@@ -324,10 +305,7 @@ export default function LandingPage() {
         Skip to how it works
       </a>
       <header className="landing-header">
-        <a className="loom-wordmark" href="#" aria-label="Loom home">
-          <LoomMark />
-          <span>loom</span>
-        </a>
+        <LoomLogo />
         <nav
           className={menuOpen ? "landing-nav nav-open" : "landing-nav"}
           aria-label="Main navigation"
@@ -571,10 +549,7 @@ export default function LandingPage() {
         </section>
       </main>
       <footer className="landing-footer">
-        <a className="loom-wordmark" href="#" aria-label="Loom home">
-          <LoomMark />
-          <span>loom</span>
-        </a>
+        <LoomLogo />
         <span>A browser-based editor for AI images and video.</span>
         <a href="#/editor">
           Open canvas <ArrowRight size={14} />

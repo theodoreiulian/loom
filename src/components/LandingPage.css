@@ -45,17 +45,8 @@
   position: relative;
   z-index: 10;
 }
-.loom-wordmark {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+.landing-header .loom-wordmark {
   font-size: 32px;
-  font-weight: 600;
-  letter-spacing: -2px;
-}
-.loom-wordmark svg {
-  width: 29px;
-  height: 29px;
 }
 .landing-nav {
   display: flex;
@@ -1070,10 +1061,6 @@
 .landing-footer .loom-wordmark {
   font-size: 24px;
 }
-.landing-footer .loom-wordmark svg {
-  width: 23px;
-  height: 23px;
-}
 .landing-footer > span {
   font-size: 10px;
   color: #a092a8;
@@ -1234,11 +1221,8 @@
     height: 78px;
     gap: 16px;
   }
-  .loom-wordmark {
+  .landing-header .loom-wordmark {
     font-size: 28px;
-  }
-  .loom-wordmark svg {
-    width: 25px;
   }
   .landing-header > .nav-cta {
     margin-left: auto;
