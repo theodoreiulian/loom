@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Settings, Sun, Moon, ChevronLeft, Edit2 } from 'lucide-react';
-import logo from '../assets/sublogo.png';
+import { LoomLogo } from './LoomLogo';
 import { useTheme } from '../context/ThemeContext';
 import { useProject } from '../context/ProjectContext';
 import { updateProjectName } from '../store/projectStore';
@@ -98,14 +98,7 @@ export default function Header({ onOpenSettings }: HeaderProps) {
         </div>
 
         {/* Center: Logo */}
-        <a href="#" aria-label="Loom home" title="Loom home" className="flex items-center justify-center absolute left-1/2 -translate-x-1/2">
-          <img
-            src={logo}
-            alt="Loom"
-            className="h-7 w-auto transition-[filter] duration-300 opacity-60"
-            style={{ filter: isLight ? 'invert(1)' : 'none' }}
-          />
-        </a>
+        <LoomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
 
         <div className="flex-1" />
 

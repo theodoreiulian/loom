@@ -3,7 +3,7 @@ import { Plus, MoreVertical, Edit2, Copy, Trash2, LayoutGrid, Sun, Moon } from '
 import { useProject } from '../context/ProjectContext';
 import { getProjects, createProject, deleteProject, duplicateProject, updateProjectName } from '../store/projectStore';
 import type { ProjectInfo } from '../store/projectStore';
-import logo from '../assets/sublogo.png';
+import { LoomLogo } from './LoomLogo';
 import { useTheme } from '../context/ThemeContext';
 import ConfirmDialog from './ConfirmDialog';
 
@@ -98,14 +98,7 @@ export default function ProjectDashboard() {
           </div>
 
           {/* Center: Logo */}
-          <a href="#" aria-label="Loom home" title="Loom home" className="flex items-center justify-center absolute left-1/2 -translate-x-1/2">
-            <img
-              src={logo}
-              alt="Loom"
-              className="h-7 w-auto transition-[filter] duration-300 opacity-60"
-              style={{ filter: isLight ? 'invert(1)' : 'none' }}
-            />
-          </a>
+          <LoomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
 
           {/* Right: Theme Toggle & New Project */}
           <div className="flex-1 flex justify-end items-center gap-1.5 pr-1">

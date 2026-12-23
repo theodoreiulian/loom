@@ -407,9 +407,6 @@ export const IMAGE_MODELS: ModelSpec[] = [
       enumParam('background', 'Background', ['auto', 'transparent', 'opaque'], 'auto'),
       enumParam('output_format', 'Format', ['png', 'jpeg', 'webp'], 'png'),
       enumParam('moderation', 'Moderation', ['auto', 'low'], 'auto'),
-      enumParam('input_fidelity', 'Input Fidelity', ['low', 'high'], 'low', {
-        help: 'How closely edits preserve the reference image.',
-      }),
     ],
   },
   {
