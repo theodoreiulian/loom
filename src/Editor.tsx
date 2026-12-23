@@ -168,7 +168,7 @@ function Flow() {
 
       // Template drop — build the whole subgraph centred on the drop point.
       const templateId = event.dataTransfer.getData(
-        "application/loom-template",
+        "application/genloom-template",
       );
       if (templateId) {
         const template = TEMPLATES.find((t) => t.id === templateId);
@@ -189,11 +189,11 @@ function Flow() {
 
       const type = event.dataTransfer.getData("application/reactflow");
       const offsetX = parseInt(
-        event.dataTransfer.getData("application/loom-offset-x") || "0",
+        event.dataTransfer.getData("application/genloom-offset-x") || "0",
         10,
       );
       const offsetY = parseInt(
-        event.dataTransfer.getData("application/loom-offset-y") || "0",
+        event.dataTransfer.getData("application/genloom-offset-y") || "0",
         10,
       );
 

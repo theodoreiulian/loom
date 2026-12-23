@@ -251,7 +251,7 @@ function createTemplateDragPreview(label: string, spec: TemplatePreviewSpec) {
 export default function Sidebar({ onDragStart, onAddTemplate }: SidebarProps) {
   const handleTemplateDragStart = (e: React.DragEvent, templateId: string, label: string, spec: TemplatePreviewSpec) => {
     const preview = createTemplateDragPreview(label, spec);
-    e.dataTransfer.setData('application/loom-template', templateId);
+    e.dataTransfer.setData('application/genloom-template', templateId);
     e.dataTransfer.effectAllowed = 'move';
     e.dataTransfer.setDragImage(preview, 170, DRAG_OFFSET_Y);
 
@@ -271,8 +271,8 @@ export default function Sidebar({ onDragStart, onAddTemplate }: SidebarProps) {
     const offsetY = DRAG_OFFSET_Y;
 
     e.dataTransfer.setData('application/reactflow', type);
-    e.dataTransfer.setData('application/loom-offset-x', String(offsetX));
-    e.dataTransfer.setData('application/loom-offset-y', String(offsetY));
+    e.dataTransfer.setData('application/genloom-offset-x', String(offsetX));
+    e.dataTransfer.setData('application/genloom-offset-y', String(offsetY));
     e.dataTransfer.effectAllowed = 'move';
     e.dataTransfer.setDragImage(preview, offsetX, offsetY);
 

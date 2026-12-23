@@ -3,7 +3,7 @@ import { Plus, MoreVertical, Edit2, Copy, Trash2, LayoutGrid, Sun, Moon } from '
 import { useProject } from '../context/ProjectContext';
 import { getProjects, createProject, deleteProject, duplicateProject, updateProjectName } from '../store/projectStore';
 import type { ProjectInfo } from '../store/projectStore';
-import { LoomLogo } from './LoomLogo';
+import { GenloomLogo } from './GenloomLogo';
 import { useTheme } from '../context/ThemeContext';
 import ConfirmDialog from './ConfirmDialog';
 
@@ -98,7 +98,7 @@ export default function ProjectDashboard() {
           </div>
 
           {/* Center: Logo */}
-          <LoomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
+          <GenloomLogo className="absolute left-1/2 -translate-x-1/2 text-[22px] leading-none" />
 
           {/* Right: Theme Toggle & New Project */}
           <div className="flex-1 flex justify-end items-center gap-1.5 pr-1">

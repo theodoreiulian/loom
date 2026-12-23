@@ -1,14 +1,14 @@
 /**
  * Model registry types.
  *
- * Every generative model Loom can call is described declaratively by a
+ * Every generative model Genloom can call is described declaratively by a
  * `ModelSpec`. Nodes store only a `modelId` plus a bag of parameter values —
  * the spec drives the settings UI, the request payload, and validation.
  */
 
 export type Modality = 'image' | 'video';
 
-/** Backends Loom knows how to talk to. */
+/** Backends Genloom knows how to talk to. */
 export type ProviderId = 'fal' | 'google' | 'openai' | 'kling' | 'modelark';
 
 /**
@@ -138,7 +138,7 @@ export interface NativeRouting {
 export type Routing = FalRouting | NativeRouting;
 
 export interface ModelSpec {
-  /** Stable Loom identifier, e.g. `fal:bytedance/seedance-2.5`. Persisted in projects. */
+  /** Stable Genloom identifier, e.g. `fal:bytedance/seedance-2.5`. Persisted in projects. */
   id: string;
   label: string;
   vendor: string;

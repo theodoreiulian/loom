@@ -1,8 +1,8 @@
 # Model catalog
 
-Loom's generators are driven by a declarative registry in `src/models/`. Each
+Genloom's generators are driven by a declarative registry in `src/models/`. Each
 entry describes a model's wire identifier, its capabilities, and the parameters
-Loom should render — the settings panel, request payloads and validation are all
+Genloom should render — the settings panel, request payloads and validation are all
 generated from it. Adding a model means adding one object, not a new code path.
 
 - `src/models/catalog.image.ts` — 22 image models

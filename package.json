@@ -1,9 +1,9 @@
 {
-  "name": "loom",
+  "name": "genloom",
   "description": "A node-based AI workflow editor for creative image and video generation pipelines.",
   "version": "0.1.0",
   "private": false,
-  "author": "Loom Contributors",
+  "author": "Genloom Contributors",
   "license": "MIT",
   "keywords": [
     "ai",

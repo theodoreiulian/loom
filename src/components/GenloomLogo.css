@@ -1,5 +1,5 @@
 /* Sized entirely by font-size, so the lockup keeps its proportions anywhere. */
-.loom-wordmark {
+.genloom-wordmark {
   display: inline-flex;
   align-items: center;
   gap: 0.25em;
@@ -7,7 +7,7 @@
   font-weight: 600;
   letter-spacing: -0.0625em;
 }
-.loom-wordmark svg {
+.genloom-wordmark svg {
   width: 0.90625em;
   height: 0.90625em;
 }

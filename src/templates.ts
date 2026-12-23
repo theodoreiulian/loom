@@ -25,7 +25,7 @@ export interface TemplateMeta {
   icon: typeof Layers;
 }
 
-export interface LoomTemplate extends TemplateMeta {
+export interface GenloomTemplate extends TemplateMeta {
   preview: TemplatePreviewSpec;
   build: (params: {
     centerX: number;
@@ -34,7 +34,7 @@ export interface LoomTemplate extends TemplateMeta {
   }) => { nodes: Node[]; edges: Edge[] };
 }
 
-export const TEMPLATES: LoomTemplate[] = [
+export const TEMPLATES: GenloomTemplate[] = [
   {
     id: 'image-pipeline',
     label: 'Image Pipeline',

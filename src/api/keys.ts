@@ -20,7 +20,7 @@ export const PROVIDER_KEYS: ProviderKeyInfo[] = [
     storageKey: 'Loom:api:fal',
     placeholder: 'fal key',
     consoleUrl: 'https://fal.ai/dashboard/keys',
-    note: 'One key unlocks most models in Loom — Seedance, Kling, Veo, Sora, FLUX, Seedream and more.',
+    note: 'One key unlocks most models in Genloom — Seedance, Kling, Veo, Sora, FLUX, Seedream and more.',
     steps: [
       'Sign in at fal.ai and open Dashboard → Keys.',
       'Create a new API key and copy it (it is only shown once).',

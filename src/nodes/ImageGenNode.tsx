@@ -102,7 +102,7 @@ function ImageGenNode({ id, data }: { id: string; data: ImageGenNodeData }) {
   const downloadOne = useCallback((src: string, idx: number) => {
     const a = document.createElement('a');
     a.href = src;
-    a.download = `loom-image-${Date.now()}-${idx + 1}.${extensionFor(mimeTypeOf(src))}`;
+    a.download = `genloom-image-${Date.now()}-${idx + 1}.${extensionFor(mimeTypeOf(src))}`;
     a.click();
   }, []);
 
