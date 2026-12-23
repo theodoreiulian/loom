@@ -8,7 +8,7 @@ import { PROVIDER_LABEL, resolveModel } from '../models';
 import { useSettingsPanel } from '../context/SettingsPanelContext';
 import { VIDEO_IMAGE_HANDLES } from '../graph/handles';
 import { handleLayout } from './handleLayout';
-import { InputHandles, InputLegend } from './ImageInputHandles';
+import { InputHandles } from './ImageInputHandles';
 
 function VideoGenNode({ id, data }: { id: string; data: VideoGenNodeData }) {
   const { updateNodeData, getNode } = useReactFlow();
@@ -24,14 +24,6 @@ function VideoGenNode({ id, data }: { id: string; data: VideoGenNodeData }) {
     () => handleLayout('video-text-in', spec.capabilities.images, VIDEO_IMAGE_HANDLES),
     [spec]
   );
-  const connected = useMemo(() => {
-    const counts: Record<string, number> = {};
-    for (const edge of edges) {
-      if (edge.target !== id || !edge.targetHandle) continue;
-      counts[edge.targetHandle] = (counts[edge.targetHandle] ?? 0) + 1;
-    }
-    return counts;
-  }, [edges, id]);
 
   const handleGenerate = useCallback(async () => {
     const { prompt, images } = resolveNodeInputs({
@@ -119,9 +111,6 @@ function VideoGenNode({ id, data }: { id: string; data: VideoGenNodeData }) {
 
       {/* Body */}
       <div className="p-4 space-y-3">
-        {/* Input legend — mirrors the handles down the left edge */}
-        <InputLegend entries={handles} connected={connected} />
-
         {/* Status bar */}
         <div className="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-surface-recessed border border-line-subtle">
           <div className={`w-2 h-2 rounded-full ${statusDotColor}`} />

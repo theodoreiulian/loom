@@ -79,7 +79,7 @@ export type ParamValues = Record<string, ParamValue>;
 /** One image input a model accepts, surfaced as its own handle on the node. */
 export interface ImageInputSpec {
   role: ImageRole;
-  /** Shown in the node legend and the handle tooltip. */
+  /** Shown in the handle tooltip. */
   label: string;
   /** The model cannot run without it. */
   required?: boolean;
