@@ -82,7 +82,7 @@ export const openaiProvider = {
       form.append('model', model);
       form.append('prompt', ctx.prompt);
       form.append('n', String(Math.max(1, Number(ctx.values.n ?? 1))));
-      for (const key of ['size', 'quality', 'background', 'output_format', 'input_fidelity'] as const) {
+      for (const key of ['size', 'quality', 'background', 'output_format'] as const) {
         const value = ctx.values[key];
         if (value !== undefined && value !== '') form.append(key, String(value));
       }
