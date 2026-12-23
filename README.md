@@ -20,7 +20,7 @@ Genloom is the editor without that part. Your keys live in `localStorage`.
 **50 models** across image and video, picked from a searchable catalog on every generator node. Full list: [docs/models.md](docs/models.md).
 
 - **Video:** Seedance 2.5 (incl. multi-reference), Seedance 2.0, Kling v3 Pro/Standard, Kling O3, Kling 3.0 / 2.6, Veo 3.1 (+ Fast/Lite), Sora 2 & Sora 2 Pro, MiniMax H3 / H3 Max, Hailuo 2.3, Wan 3.0 (+ Prime), Grok Imagine Video 1.5, Gemini Omni Flash 1.1, FLUX 3 Video, LTX Video 2.3, PixVerse V6
-- **Image:** Nano Banana 2 & Nano Banana Pro (Gemini 3.x Image), GPT Image 2 and 2.5 (Flare/Sunburst), FLUX 2 Pro/Max, Seedream 5.0 Pro & 4.5, Qwen Image 3, Ideogram V4, Recraft V4.1, Krea 2, Grok Imagine Image 2.0
+- **Image:** Nano Banana 2, Nano Banana 2 Lite & Nano Banana Pro (Gemini 3.x Image), GPT Image 2 and 2.5 (Flare/Sunburst), FLUX 2 Pro/Max, Seedream 5.0 Pro & 4.5, Qwen Image 3, Ideogram V4, Recraft V4.1, Krea 2, Grok Imagine Image 2.0, Kling Image v3
 - **Text:** Gemini 3.8 Flash / 3.5 Flash-Lite / 3.1 Pro for prompt engineering
 
 You can chain these however you want — e.g. text node refines a prompt → image node generates → that image becomes a video's start frame.
@@ -38,7 +38,7 @@ npm install
 npm run dev
 ```
 
-Needs Node 18+. Open the settings panel in the header to paste your API keys. There are short walkthroughs in the app for each provider if you haven't generated a key before.
+Needs Node 22.12+. Open the settings panel in the header to paste your API keys. There are short walkthroughs in the app for each provider if you haven't generated a key before.
 
 Start with a fal.ai key — it unlocks most of the catalog. Add Google, OpenAI, BytePlus or Kling keys if you want to call those providers directly.
 
@@ -86,7 +86,7 @@ Models live in a declarative registry (`src/models/`) that drives the settings U
 
 Missing a provider? Replicate, Runway, Luma, local SDXL via a server URL, audio models — open a PR. New fal-hosted models are usually a single catalog entry; new backends need a small adapter in `src/api/providers/`.
 
-Beyond new providers, there's plenty of room for ideas that change how the editor itself works: batch runs, looping nodes, conditional branches, saving/loading graphs, sharing presets, better caching of intermediate outputs.
+Beyond new providers, there's plenty of room for ideas that change how the editor itself works: batch runs, looping nodes, conditional branches, exporting/importing graphs as files, sharing presets, better caching of intermediate outputs.
 
 ## License
 
